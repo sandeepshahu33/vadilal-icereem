@@ -1,6 +1,6 @@
 # 🍦 Vadilal Ice Cream Website
 
-A frontend website for **Vadilal Ice Cream**, created as part of my web development training. This project helped me practice Bootstrap, Splide.js, and creative wave designs while building an attractive ice cream website.
+A desktop-focused frontend website for **Vadilal Ice Cream**, developed as part of my web development training. This project helped me practice Bootstrap, Splide.js, and creative wave designs while building an attractive ice cream website.
 
 ## 🌐 Live Demo
 
@@ -11,6 +11,12 @@ A frontend website for **Vadilal Ice Cream**, created as part of my web developm
 The Vadilal Ice Cream website is a frontend development project designed to showcase ice cream products and create an engaging user interface.
 
 During this project, I practiced using Bootstrap for layout and styling, Splide.js for sliders and carousels, and wave-shaped design elements to make the website visually appealing.
+
+## 🖥️ Website Compatibility
+
+- Designed primarily for laptop and desktop screens.
+- The website is **not fully responsive**.
+- The layout may not display correctly on mobile phones or smaller screens.
 
 ## 🛠️ Technologies Used
 
@@ -27,7 +33,7 @@ During this project, I practiced using Bootstrap for layout and styling, Splide.
 - Creating wave-shaped sections and decorative designs
 - Styling webpages using CSS
 - Organizing frontend project files
-- Combining HTML, CSS, and JavaScript to build a complete website
+- Combining HTML, CSS, and JavaScript to build a website
 
 ## 📂 Project Structure
 
@@ -35,7 +41,6 @@ During this project, I practiced using Bootstrap for layout and styling, Splide.
 vadilal-icereem/
 │
 ├── index.html
-├── test.html
 │
 ├── css/
 │   ├── bootstrap.css
