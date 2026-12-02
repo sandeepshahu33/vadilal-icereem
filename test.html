@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Auto Scroll Test</title>
+
+  <!-- Splide CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4/dist/css/splide.min.css">
+</head>
+<body>
+
+<section id="slider2" class="splide">
+  <div class="splide__track">
+    <ul class="splide__list">
+      <li class="splide__slide"><img src="https://picsum.photos/300/200?1"></li>
+      <li class="splide__slide"><img src="https://picsum.photos/300/200?2"></li>
+      <li class="splide__slide"><img src="https://picsum.photos/300/200?3"></li>
+      <li class="splide__slide"><img src="https://picsum.photos/300/200?4"></li>
+      <li class="splide__slide"><img src="https://picsum.photos/300/200?5"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- JS ORDER IMPORTANT -->
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4/dist/js/splide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll/dist/js/splide-extension-auto-scroll.min.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  new Splide('#slider2', {
+    type: 'loop',
+    drag: 'free',
+    snap: false,
+    easing: 'linear',
+    perPage: 2,
+
+    autoScroll: {
+      speed: 3,
+      pauseOnHover: false,
+    },
+
+  }).mount(window.splide.Extensions);
+});
+</script>
+
+</body>
+</html>
